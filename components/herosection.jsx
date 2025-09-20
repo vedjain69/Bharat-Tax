@@ -6,6 +6,7 @@ import { Button } from './ui/button';
 import Image from 'next/image';
 import Heroimage from '@/Assets/Heroimage.png';
 
+
 const herosection = () => {
 
     const imageRef=useRef();
@@ -52,6 +53,8 @@ const herosection = () => {
             <Image src={Heroimage}width={1000} height={720} alt="Dashboard" className='rounded-lg shadow-2xl border mx-auto mt-4 '/>
         </div>
       </div>
+
+      
     </div>
   )
 }

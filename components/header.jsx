@@ -41,6 +41,8 @@ const header = () => {
         <UserButton appearance={{elements:{userButtonAvatarBox:"w-12 h-12"}}}/>
       </SignedIn>
       </div>
+
+      
       </nav>
     </div>
   )
