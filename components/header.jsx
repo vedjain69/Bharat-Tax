@@ -5,8 +5,10 @@ import  Logo from '@/Assets/Logo.png'
 import Image from 'next/image'
 import { Button } from './ui/button'
 import { LayoutDashboard, PenBox } from 'lucide-react'
+import {checkUser} from '@/lib/checkUser';
 
-const header = () => {
+const header = async () => {  //async means this function does something that takes time
+  await checkUser();          //await means that wait for this function to execute then proceed
   return (
     <div className='fixed top-0 z-50 w-full bg-white/80 border-b backdrop-blur-md' >
       <nav className='mx-auto px-4 py-4 flex items-center justify-between'>
