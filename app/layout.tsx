@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/header"
 import {ClerkProvider} from "@clerk/nextjs"
+import { Toaster } from "@/components/ui/sonner"
 
 //You are using inter font which is been taken directly from google fonts.
 // here we are using its one of the variant that is latin
@@ -25,7 +26,7 @@ export default function RootLayout({
         <Header/>
         {/* header */}
         <main className="min-h-screen"> {children} </main>
-
+        <Toaster richColors/>
         {/*Footer */}
         <footer className="bg-green-100 py-12">
           <div className="container mx-auto text-center text-gray-800 px-4"> 

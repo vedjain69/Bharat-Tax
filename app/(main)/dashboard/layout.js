@@ -4,8 +4,7 @@ import DashboardPage from './page'
 const Dashboardlayout = () => {
   return (
     <div className='px-5'>
-      <h1 className='text-6xl  gradient-title bg-gradient-to-br from-blue-600 to-black font-extrabold tracking-tighter pr-2 pb-2 text-transparent bg-clip-text
-'>Dashboard</h1>
+      <h1 className='text-4xl text-gray-700 font-extrabold mt-30 pr-2 pb-2 '>Dashboard</h1>
 
 
 <DashboardPage/>
